@@ -1,0 +1,10 @@
+# Compiled Lua sources
+luac.out
+
+# Archives
+*.zip
+*.tar.gz
+
+# the units' memory, written by the script
+kx155a_state.ini
+kx155a_state.ini.tmp
