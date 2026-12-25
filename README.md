@@ -1,9 +1,10 @@
-<p align="center"><img src="docs/gallery/plate_title.png" width="100%" alt="LX 155A, NAV/COMM for X-Plane 12"></p>
+<h1 align="center">LX 155A</h1>
+<p align="center">NAV/COMM for X-Plane 12</p>
 
 <p align="center"><img src="docs/gallery/hero.jpg" width="100%" alt="The LX 155A in the cockpit in low sun"></p>
 <p align="center">The Bendix/King KX 155A, rebuilt for X-Plane 12. Every picture of our radio here is taken in the sim.</p>
 
-<img src="docs/gallery/plate_real.png" width="420" alt="Real and ours">
+## Real and ours
 
 <p align="center"><img src="docs/gallery/real_vs_ours.jpg" width="100%" alt="A real Bendix/King KX 155A on the left, the LX 155A in X-Plane on the right, showing the same frequencies"></p>
 <p align="center">A real KX 155A, and ours in X-Plane 12. Same frequencies, matched angle.<br><sub>Photo of the real unit: <a href="https://commons.wikimedia.org/wiki/File:AvionicsStack.JPG">Nenyedi, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a> (cropped).</sub></p>
@@ -11,7 +12,7 @@
 <p align="center"><img src="docs/gallery/front.jpg" width="100%" alt="The LX 155A seen straight from the front in the cockpit"></p>
 <p align="center">Straight from the front, in cockpit daylight.</p>
 
-<img src="docs/gallery/plate_wear.png" width="420" alt="Worn in">
+## Worn in
 
 <p align="center"><img src="docs/gallery/scratches.jpg" width="100%" alt="Scratches and dust on the display lens in grazing light"></p>
 <p align="center">Scratches and dust show up when the sun grazes the lens.</p>
@@ -27,7 +28,7 @@
 </tr>
 </table>
 
-<img src="docs/gallery/plate_display.png" width="420" alt="The display">
+## The display
 
 <p align="center"><img src="docs/gallery/night_brim.jpg" width="100%" alt="Night: the BRIM setup page, value 85"></p>
 <p align="center">Night, on the setup page: minimum brightness at 85.</p>
@@ -38,7 +39,7 @@
 <p align="center"><img src="docs/gallery/day_dusk_night.jpg" width="100%" alt="The same view by day, at dusk and at night"></p>
 <p align="center">It dims itself with the light around it.</p>
 
-<img src="docs/gallery/plate_feel.png" width="420" alt="In the hand">
+## In the hand
 
 <p align="center"><img src="docs/gallery/tune.gif" width="552" alt="Pull the knob, tune, push, swap"></p>
 <p align="center">Pull, tune, push, swap.</p>
@@ -46,14 +47,14 @@
 <p align="center"><img src="docs/gallery/pages.gif" width="916" alt="The five NAV pages with a moving course needle"></p>
 <p align="center">Five NAV pages, with a live course needle.</p>
 
-<img src="docs/gallery/plate_trust.png" width="420" alt="Why trust it">
+## Why trust it
 
 - Sized from Bendix/King's installation manual.
 - Segment shapes measured from the factory figures.
 - Worked the way the Pilot's Guide describes, then tested in the sim.
 - Where it differs from the real unit, [the manual](LX155A_Manual.pdf) says so.
 
-<img src="docs/gallery/plate_get.png" width="420" alt="Get it">
+## Get it
 
 **[Download](https://github.com/X-Plane/LX-155A/releases)** · **[Read the manual](LX155A_Manual.pdf)**
 
