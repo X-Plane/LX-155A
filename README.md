@@ -33,10 +33,10 @@
 
 <br>
 
-<table align="center" width="70%">
+<table align="center">
 <tr>
-<td width="50%"><img src="docs/gallery/knob.jpg" width="100%" alt="The large COMM knob and its lettering"></td>
-<td width="50%"><img src="docs/gallery/keys.jpg" width="100%" alt="The transfer key and the CHAN key"></td>
+<td width="50%"><img src="docs/gallery/knob.jpg" width="280" alt="The large COMM knob and its lettering"></td>
+<td width="50%"><img src="docs/gallery/keys.jpg" width="280" alt="The transfer key and the CHAN key"></td>
 </tr>
 <tr>
 <td align="center">Knurling you can count.</td>
@@ -56,12 +56,12 @@
 
 <br>
 
-<p align="center"><img src="docs/gallery/segments.jpg" width="50%" alt="Lit and unlit display segments at dusk"></p>
+<p align="center"><img src="docs/gallery/segments.jpg" width="40%" alt="Lit and unlit display segments at dusk"></p>
 <p align="center">278 segments, each drawn on its own. The unlit ones are real pieces in the model.</p>
 
 <br>
 
-<p align="center"><img src="docs/gallery/day_dusk_night.jpg" width="80%" alt="The same view by day, at dusk and at night"></p>
+<p align="center"><img src="docs/gallery/day_dusk_night.jpg" width="65%" alt="The same view by day, at dusk and at night"></p>
 <p align="center">It dims itself with the light around it.</p>
 
 <br>
